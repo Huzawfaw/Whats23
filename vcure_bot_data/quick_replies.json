@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "created_at": "2026-03-30T08:35:16.784Z",
+    "trigger_keyword": "hours",
+    "response_text": "🕐 *Vcure Support Hours*\nMonday–Saturday: 9 AM – 9 PM\nSunday: 10 AM – 6 PM\n\nFor emergencies, visit: https://www.vcure.app/emergency",
+    "is_active": 1
+  },
+  {
+    "id": 2,
+    "created_at": "2026-03-30T08:35:16.785Z",
+    "trigger_keyword": "pricing",
+    "response_text": "💰 *Vcure Consultation Fees*\nOnline Consultation: Starting from PKR 500\nIn-Clinic Visit: Varies by doctor\nHome Visit: Starting from PKR 1,500\n\nBook now: https://www.vcure.app/doctors",
+    "is_active": 1
+  },
+  {
+    "id": 3,
+    "created_at": "2026-03-30T08:35:16.785Z",
+    "trigger_keyword": "location",
+    "response_text": "📍 *Vcure Service Areas*\nWe serve multiple cities across Pakistan.\nFind doctors near you: https://www.vcure.app/doctors",
+    "is_active": 1
+  }
+]

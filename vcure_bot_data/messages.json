@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "created_at": "2026-03-30T08:47:21.842Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "hello",
+    "wa_message_id": "sim_1774860441681",
+    "timestamp": "2026-03-30T08:47:21.842Z"
+  },
+  {
+    "id": 2,
+    "created_at": "2026-03-30T08:47:28.385Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "1",
+    "wa_message_id": "sim_1774860448384",
+    "timestamp": "2026-03-30T08:47:28.385Z"
+  },
+  {
+    "id": 3,
+    "created_at": "2026-03-30T08:47:31.273Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "2",
+    "wa_message_id": "sim_1774860451272",
+    "timestamp": "2026-03-30T08:47:31.273Z"
+  },
+  {
+    "id": 4,
+    "created_at": "2026-03-30T08:47:32.234Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "3",
+    "wa_message_id": "sim_1774860452234",
+    "timestamp": "2026-03-30T08:47:32.234Z"
+  },
+  {
+    "id": 5,
+    "created_at": "2026-03-30T08:47:33.293Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "4",
+    "wa_message_id": "sim_1774860453293",
+    "timestamp": "2026-03-30T08:47:33.293Z"
+  },
+  {
+    "id": 6,
+    "created_at": "2026-03-30T08:47:33.810Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "5",
+    "wa_message_id": "sim_1774860453809",
+    "timestamp": "2026-03-30T08:47:33.810Z"
+  },
+  {
+    "id": 7,
+    "created_at": "2026-03-30T08:47:34.352Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "menu",
+    "wa_message_id": "sim_1774860454352",
+    "timestamp": "2026-03-30T08:47:34.352Z"
+  },
+  {
+    "id": 8,
+    "created_at": "2026-03-30T08:47:35.683Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "hours",
+    "wa_message_id": "sim_1774860455682",
+    "timestamp": "2026-03-30T08:47:35.683Z"
+  },
+  {
+    "id": 9,
+    "created_at": "2026-03-30T08:47:36.627Z",
+    "conversation_id": 1,
+    "phone": "923001234567",
+    "direction": "inbound",
+    "content": "pricing",
+    "wa_message_id": "sim_1774860456627",
+    "timestamp": "2026-03-30T08:47:36.627Z"
+  }
+]
